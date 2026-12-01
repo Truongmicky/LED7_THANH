@@ -169,3 +169,4 @@ void LED7_Display(uint8_t num) {
 ## ⚠️ 6. Lưu ý khi lắp mạch thực tế
 1. **Điện trở hạn dòng:** Luôn mắc nối tiếp điện trở `220Ω - 330Ω` vào mỗi chân thanh LED (`a-g`) để tránh cháy LED và quá dòng chân GPIO của STM32 (dòng tối đa mỗi chân GPIO của STM32F103 là khoảng `25mA`).
 2. **Kiểm tra loại LED:** Nếu nạp code vào mà LED hiển thị ngược (số 8 lại tắt hết, số 1 lại sáng 5 thanh), bạn đang dùng **Common Anode** $\rightarrow$ Chỉ cần đổi `GPIO_PIN_SET` và `GPIO_PIN_RESET` trong hàm `LED7_Display` hoặc dùng bảng mã Common Anode.
+3.<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/5e7be0dc-4718-4c49-921f-05e08c7d9b76" />
